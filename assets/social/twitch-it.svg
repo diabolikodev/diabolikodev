@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" role="img" aria-label="Diaboliko">
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#19191e"/><stop offset="1" stop-color="#09090c"/></linearGradient><radialGradient id="glow"><stop stop-color="#ed2334" stop-opacity=".19"/><stop offset="1" stop-color="#ed2334" stop-opacity="0"/></radialGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e9e9ee" stroke-opacity=".045"/></pattern></defs>
+ <rect x="1" y="1" width="638" height="198" rx="13" fill="url(#bg)" stroke="#34343c" stroke-width="2"/>
+ <rect x="2" y="2" width="636" height="196" rx="12" fill="url(#grid)"/>
+ <ellipse cx="515" cy="100" rx="120" ry="94" fill="url(#glow)"/>
+ <path d="M21 25v150" stroke="#ed2334" stroke-width="3" stroke-linecap="round"/>
+ <path d="M443 28v144" stroke="#373039" stroke-dasharray="3 7"/>
+ <g font-family="Arial, Helvetica, sans-serif"><text x="42" y="46" fill="#ff5361" font-size="16" font-weight="700" letter-spacing="2">TWITCH / LIVE</text>
+ <text x="40" y="100" font-size="40" font-weight="700" fill="#f5f5f6">Diaboliko</text>
+ <text x="42" y="132" font-size="19" fill="#c4c4cc">Gaming · Dirette</text>
+ <text x="42" y="168" font-size="15" font-weight="700" letter-spacing="1.2" fill="#ff5361">SCOPRI </text></g>
+ <g transform="translate(481 48) scale(1.02)" fill="none" stroke="#f3f3f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17h74v53H52L32 88V70H12z"/><path d="M40 32v19M63 32v19"/></g>
+ <path d="M594 33h15v15m0-15-17 17" fill="none" stroke="#ed2334" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
